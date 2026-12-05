@@ -1,0 +1,20 @@
+{
+  "name": "chromedriver_binary",
+  "package": "chromedriver-binary",
+  "version": "1.0.0",
+  "title": "مكتبة chromedriver_binary — مكتبة chromedriver_binary للغة APL للغة APL",
+  "description": "مكتبة chromedriver_binary للغة APL. كلمات عربية للغة APL تلف حزمة chromedriver_binary.",
+  "entry": "chromedriver_binary_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "chromedriver-binary"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "chromedriver_binary"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-chromedriver_binary"
+}
